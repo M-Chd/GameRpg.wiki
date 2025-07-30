@@ -24,7 +24,6 @@ If you have a Game Over, press ENTER to quit the game.
 ***
 # **2. Screenshots and gameplay**
 
-***
 ## The Title screen.
 
 <img width="629" height="470" alt="image" src="https://github.com/user-attachments/assets/378d1472-e6f0-4feb-a4c9-b2b3ea145afd" />
@@ -42,8 +41,6 @@ If you have a Game Over, press ENTER to quit the game.
 ***
 
 ## **3. Project's structure**
-
-***
 
 The main project's folder is like this:
 
